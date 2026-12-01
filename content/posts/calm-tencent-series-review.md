@@ -12,7 +12,7 @@ draft: false
 <!-- LEARNING-START -->
 ## 처음 읽는 분을 위한 안내
 
-**학습 위치:** [작은 단위를 묶어 표현하기]({{< relref "learn" >}}#representation) · 9/10
+**학습 위치:** [작은 단위를 묶어 표현하기]({{< relref "learn" >}}#representation) · 10/11
 
 텍스트 조각을 묶어 숫자 표현으로 예측하려면 묶는 방법과 학습 목표, 글로 되돌리는 방법이 함께 필요하다. 이 시리즈는 그 선택들이 어떻게 연결되는지 다룬다. 처음에는 각 논문이 이 세 부분 중 어디를 바꾸는지 구분해 읽자.
 
@@ -24,7 +24,7 @@ draft: false
 
 **이번 글의 목표:** 묶음 표현·예측 목표·출력 복원의 관계 이해하기.
 
-**이 학습 경로의 앞 글:** [\[서베이\] 연속 의미 공간에서 예측하는 언어 모델 — Discrete Token을 넘어서 (LCM, Coconut, CALM, Diffusion LM, JEPA)]({{< relref "posts/continuous-vector-language-models" >}}).
+**이 학습 경로의 앞 글:** [\[서베이\] JEPA 완전 정복 — 픽셀도 토큰도 아닌 '표현'을 예측하다 (I-JEPA부터 V-JEPA 2.1, LeJEPA, LLM-JEPA, VL-JEPA까지)]({{< relref "posts/jepa-complete-survey" >}}).
 
 토큰과 벡터가 낯설다면 [텍스트 데이터 다루기]({{< relref "posts/build-llm-ch2-working-with-text-data" >}})의 설명부터 읽자.
 

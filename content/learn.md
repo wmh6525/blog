@@ -160,8 +160,9 @@ draft: false
 6. [\[논문 리뷰\] BLT-D — Byte Latent Transformer에 블록 디퓨전을 결합해 추론을 92% 가속]({{< relref "posts/blt-d-review" >}}) — 묶은 입력 처리와 바이트 출력 생성의 비용 구분하기.
 7. [\[논문 리뷰\] SONAR — 200개 언어 + 음성을 하나의 1024차원 공간에 통합한 다국어 임베딩]({{< relref "posts/sonar-review" >}}) — 서로 다른 언어의 문장을 같은 벡터 공간에 두는 목적 이해하기.
 8. [\[서베이\] 연속 의미 공간에서 예측하는 언어 모델 — Discrete Token을 넘어서 (LCM, Coconut, CALM, Diffusion LM, JEPA)]({{< relref "posts/continuous-vector-language-models" >}}) — 다음 글 조각 대신 중간 벡터를 예측한다는 뜻 이해하기.
-9. [\[심화 리뷰\] CALM + Tencent WeChat AI 시리즈 — Scoring Rules · Patch Training · EAR · CALM 모든 수식 완전 해부]({{< relref "posts/calm-tencent-series-review" >}}) — 묶음 표현·예측 목표·출력 복원의 관계 이해하기.
-10. [\[논문 리뷰\] Hourglass Diffusion Transformers — 메가픽셀에서 DiT의 99% 연산을 절약하다]({{< relref "posts/hourglass-dit-review" >}}) — 이미지의 해상도를 바꾸며 계산하는 구조 이해하기.
+9. [\[서베이\] JEPA 완전 정복 — 픽셀도 토큰도 아닌 '표현'을 예측하다 (I-JEPA부터 V-JEPA 2.1, LeJEPA, LLM-JEPA, VL-JEPA까지)]({{< relref "posts/jepa-complete-survey" >}}) — 입력 공간이 아니라 표현 공간에서 예측한다는 말이 무엇을 얻고 무엇을 위험하게 만드는지 설명하기.
+10. [\[심화 리뷰\] CALM + Tencent WeChat AI 시리즈 — Scoring Rules · Patch Training · EAR · CALM 모든 수식 완전 해부]({{< relref "posts/calm-tencent-series-review" >}}) — 묶음 표현·예측 목표·출력 복원의 관계 이해하기.
+11. [\[논문 리뷰\] Hourglass Diffusion Transformers — 메가픽셀에서 DiT의 99% 연산을 절약하다]({{< relref "posts/hourglass-dit-review" >}}) — 이미지의 해상도를 바꾸며 계산하는 구조 이해하기.
 
 ## 여러 빈칸을 복원하며 글 만들기 {#diffusion}
 

@@ -12,7 +12,7 @@ draft: false
 <!-- LEARNING-START -->
 ## 처음 읽는 분을 위한 안내
 
-**학습 위치:** [작은 단위를 묶어 표현하기]({{< relref "learn" >}}#representation) · 8/10
+**학습 위치:** [작은 단위를 묶어 표현하기]({{< relref "learn" >}}#representation) · 8/11
 
 다음 단어 조각 대신 다음 문장이나 생각의 중간 표현을 숫자 묶음으로 예측할 수 있을까? 이 글은 그 방향의 여러 방법을 비교한다. 무엇을 예측하고 그 결과를 어떻게 읽을 수 있는 글로 바꾸는지를 함께 확인하자.
 
@@ -334,6 +334,8 @@ Azure AI Foundry, AWS Bedrock에서 사용 가능.
 
 ## 5. JEPA 스타일 (LeCun의 비전)
 
+> JEPA의 정의, I-JEPA·V-JEPA, LeJEPA, 그리고 LLM-JEPA 이후의 후속 연구와 부정적 결과는 [\[서베이\] JEPA 완전 정복]({{< relref "posts/jepa-complete-survey" >}})에서 자세히 다룬다.
+
 ### 5.1 LLM-JEPA — 2025
 
 - **arXiv**: 2509.14252
@@ -530,7 +532,7 @@ Azure AI Foundry, AWS Bedrock에서 사용 가능.
 
 **확인 질문:** 다음 글 조각 대신 중간 벡터를 예측한다는 뜻 이해하기를 목표로, 본문에서 다룬 입력·중간 과정·결과를 자기 말로 설명해 보자. 실험이나 사례가 있다면 어떤 조건에서 확인했는지도 덧붙여 보자.
 
-**다음 글:** [\[심화 리뷰\] CALM + Tencent WeChat AI 시리즈 — Scoring Rules · Patch Training · EAR · CALM 모든 수식 완전 해부]({{< relref "posts/calm-tencent-series-review" >}}) — 묶음 표현·예측 목표·출력 복원의 관계 이해하기.
+**다음 글:** [\[서베이\] JEPA 완전 정복 — 픽셀도 토큰도 아닌 '표현'을 예측하다 (I-JEPA부터 V-JEPA 2.1, LeJEPA, LLM-JEPA, VL-JEPA까지)]({{< relref "posts/jepa-complete-survey" >}}) — 입력 공간이 아니라 표현 공간에서 예측한다는 말이 무엇을 얻고 무엇을 위험하게 만드는지 설명하기.
 
 [전체 학습 순서]({{< relref "learn" >}}) · [용어 사전]({{< relref "ai-glossary" >}})
 
