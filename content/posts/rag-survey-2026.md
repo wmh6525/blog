@@ -7,6 +7,10 @@ summary: "2026년 기준 RAG(Retrieval-Augmented Generation)의 최신 동향을
 math: true
 toc: true
 draft: false
+topics: ["검색·RAG"]
+fields: ["언어모델", "에이전트"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

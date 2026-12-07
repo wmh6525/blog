@@ -7,6 +7,7 @@ summary: "로그인 메일을 기다리는 게 가장 큰 벽이었다. 처음 �
 math: false
 toc: true
 draft: false
+post_group: devlog
 ---
 
 <!-- LEARNING-START -->

@@ -7,6 +7,10 @@ summary: "Bayesian Surprise를 수식부터 직관까지 상세히 설명한다.
 math: true
 toc: true
 draft: false
+topics: ["평가·해석"]
+fields: ["범용·이론"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

@@ -7,6 +7,10 @@ summary: "2026년 10~11월 arXiv 경량화 논문 정리. 가중치를 줄이는
 math: true
 toc: true
 draft: false
+topics: ["경량화·배포"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

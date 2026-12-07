@@ -7,6 +7,10 @@ summary: "다음 토큰 예측(NTP)을 넘어, 연속 벡터 공간에서 직접
 math: true
 toc: true
 draft: false
+topics: ["모델 아키텍처"]
+fields: ["언어모델", "멀티모달"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

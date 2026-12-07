@@ -7,6 +7,10 @@ summary: "Diffusion Language Model(DLM)의 모든 것. 이미지 디퓨전을 �
 math: true
 toc: true
 draft: false
+topics: ["모델 아키텍처"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

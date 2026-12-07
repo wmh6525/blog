@@ -7,6 +7,7 @@ summary: "회사 안의 지식을 다루는 KMS와 밖으로 내보낼 콘텐츠
 math: false
 toc: true
 draft: false
+post_group: research
 ---
 
 <!-- LEARNING-START -->

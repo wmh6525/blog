@@ -7,6 +7,10 @@ summary: "LLM 생성이 느린 진짜 이유부터 시작해, 추측 디코딩�
 math: true
 toc: true
 draft: false
+topics: ["추론·효율화"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

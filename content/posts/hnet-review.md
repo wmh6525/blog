@@ -7,6 +7,10 @@ summary: "H-Net 논문 상세 리뷰. 외부 모델 없이 바이트 시퀀스�
 math: true
 toc: true
 draft: false
+topics: ["모델 아키텍처"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

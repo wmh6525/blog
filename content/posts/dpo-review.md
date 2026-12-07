@@ -7,6 +7,10 @@ summary: "DPO(Direct Preference Optimization) 논문 상세 리뷰. RLHF의 3단
 math: true
 toc: true
 draft: false
+topics: ["학습법"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

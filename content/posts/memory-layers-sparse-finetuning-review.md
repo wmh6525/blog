@@ -7,6 +7,10 @@ summary: "Product Key Memory 계열 논문 5편을 한 줄기로 묶어 읽는�
 math: true
 toc: true
 draft: false
+topics: ["모델 아키텍처", "학습법", "메모리·지속학습"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

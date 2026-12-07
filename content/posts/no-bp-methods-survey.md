@@ -6,6 +6,10 @@ categories: ["ML/AI"]
 summary: "Hinton의 Forward-Forward, MeZO, Predictive Coding, Evolution Strategies, Energy-Based Transformers까지 — BP 대안 학습 방법론들을 정리하고, 각각의 LLM 적용 가능성을 검토한다."
 math: true
 toc: true
+topics: ["학습법"]
+fields: ["언어모델", "범용·이론"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

@@ -7,6 +7,10 @@ summary: "HDiT 논문 상세 리뷰. Hourglass 패턴을 Diffusion Transformer�
 math: true
 toc: true
 draft: false
+topics: ["모델 아키텍처", "추론·효율화"]
+fields: ["비전"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

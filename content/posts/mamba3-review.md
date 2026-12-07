@@ -7,6 +7,10 @@ summary: "Mamba-3 논문 리뷰 (ICLR 2026). Exponential-Trapezoidal 이산화, 
 math: true
 toc: true
 draft: false
+topics: ["모델 아키텍처", "추론·효율화"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

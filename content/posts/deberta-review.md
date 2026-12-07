@@ -7,6 +7,10 @@ summary: "DeBERTa 모델 패밀리(v1/v2/v3)를 상세 리뷰한다. Disentangle
 math: true
 toc: true
 draft: false
+topics: ["모델 아키텍처", "학습법"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

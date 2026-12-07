@@ -7,6 +7,10 @@ summary: "SONAR 논문 상세 리뷰. NLLB-200을 1024-dim 병목으로 증류�
 math: true
 toc: true
 draft: false
+topics: ["학습법"]
+fields: ["언어모델", "멀티모달"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

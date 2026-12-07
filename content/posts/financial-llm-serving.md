@@ -6,6 +6,7 @@ categories: ["ML/AI"]
 summary: "브라우저와 GPU 서버 사이 프록시를 구성하고, 응답 객체·배열 불일치와 배치 추론 비용을 정리한 기록."
 toc: true
 draft: false
+post_group: devlog
 ---
 
 [시리즈 안내]({{< relref "posts/financial-llm-devlog" >}}) · 이전: [정보누수 수정]({{< relref "posts/financial-llm-leakage" >}})
@@ -110,3 +111,4 @@ const predictions = Object.entries(result.predictions).map(
 이 게시 작업에서는 실제 운영 서버 접속이나 모델 API 호출을 수행하지 않았다. 위 코드는 당시 문제와 해결 방식을 공개용 주소로 정리한 예제다.
 
 출처: 노션 「260112 일지」, 「260113 일지」.
+

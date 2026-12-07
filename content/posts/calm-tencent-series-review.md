@@ -7,6 +7,10 @@ summary: "CALM(Continuous Autoregressive Language Models) 심화 리뷰. Tencent
 math: true
 toc: true
 draft: false
+topics: ["모델 아키텍처", "학습법"]
+fields: ["언어모델", "멀티모달"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

@@ -7,6 +7,10 @@ summary: "DSF(대각 고정 피드백)와 EqProp-SeqLearning(평형전파 NLP) �
 math: true
 toc: true
 draft: false
+topics: ["학습법"]
+fields: ["범용·이론"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

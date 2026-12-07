@@ -7,6 +7,10 @@ summary: "OPQE 논문 상세 리뷰. HyDE의 가상 문서 생성에 PPO 기반 
 math: true
 toc: true
 draft: false
+topics: ["학습법", "검색·RAG"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

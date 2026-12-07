@@ -7,6 +7,10 @@ summary: "15개 이상의 논문과 형식적 증명, 실험 결과를 종합하
 math: true
 toc: true
 draft: false
+topics: ["평가·해석"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

@@ -7,6 +7,10 @@ summary: "Seismic 논문 상세 리뷰. 학습된 희소 표현(SPLADE 등)을 �
 math: true
 toc: true
 draft: false
+topics: ["추론·효율화", "검색·RAG"]
+fields: ["정보검색"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

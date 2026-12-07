@@ -7,6 +7,10 @@ summary: "Nature Neuroscience 2024 논문 리뷰. Prospective Configuration은 '
 math: true
 toc: true
 draft: false
+topics: ["학습법"]
+fields: ["범용·이론"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

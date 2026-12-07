@@ -7,6 +7,10 @@ summary: "ICLR 2026에서 발표된 Meta-PCN 논문 리뷰. 깊은 Predictive Co
 math: true
 toc: true
 draft: false
+topics: ["학습법"]
+fields: ["범용·이론"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

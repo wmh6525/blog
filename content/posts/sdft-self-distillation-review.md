@@ -7,6 +7,10 @@ summary: "LLM을 파인튜닝하면 새 기술은 배우지만 원래 잘하던 
 math: true
 toc: true
 draft: false
+topics: ["학습법", "메모리·지속학습"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

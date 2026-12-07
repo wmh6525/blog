@@ -7,6 +7,10 @@ summary: "RAG 시스템에서 검색 직전 쿼리 단계의 성능을 높이는
 math: true
 toc: true
 draft: false
+topics: ["검색·RAG"]
+fields: ["언어모델", "에이전트"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

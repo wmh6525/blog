@@ -7,6 +7,10 @@ summary: "Mamba-2 논문 리뷰. Structured State Space Duality(SSD)를 통해 S
 math: true
 toc: true
 draft: false
+topics: ["모델 아키텍처"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

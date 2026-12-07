@@ -22,7 +22,7 @@ hasCJKLanguage = true
 
   [params.homeInfoParams]
     Title = "Research Lab"
-    Content = "ML/AI 연구 노트 · 논문 리뷰 · 코드 구현 기록\n\n처음 읽는다면 [AI 기초 설명](/blog/ai-basics/)부터 시작하세요. [학습 순서](/blog/learn/)에서 관심 분야를 고르고, [선수 논문 지도](/blog/paper-prerequisites/)로 필요한 개념을 연결할 수 있습니다."
+    Content = "ML/AI 연구 노트 · 논문 리뷰 · 코드 구현 기록\n\n[분야별 논문 모음](/blog/papers/)에서 학습법·모델 아키텍처·비전 등으로 골라 읽을 수 있습니다. 처음 읽는다면 [AI 기초 설명](/blog/ai-basics/)부터 시작하세요. [학습 순서](/blog/learn/)와 [선수 논문 지도](/blog/paper-prerequisites/)도 함께 이용하세요."
 
   [[params.socialIcons]]
     name = "github"
@@ -52,43 +52,97 @@ hasCJKLanguage = true
 [[menu.main]]
   name = "홈"
   url = "/"
-  weight = 1
+  weight = 10
 
 [[menu.main]]
   name = "학습 순서"
   url = "/learn/"
+  weight = 20
+
+[[menu.main]]
+  name = "내 연구노트"
+  url = "/research-notes/"
+  weight = 30
+
+[[menu.main]]
+  identifier = "paper-reviews"
+  name = "논문리뷰"
+  url = "/papers/"
+  weight = 40
+
+[[menu.main]]
+  name = "개발일지"
+  url = "/devlogs/"
+  weight = 35
+
+[[menu.main]]
+  parent = "paper-reviews"
+  name = "Vision · 비전"
+  url = "/papers/"
+  params = { field = "비전" }
+  weight = 1
+
+[[menu.main]]
+  parent = "paper-reviews"
+  name = "LLM · 언어모델"
+  url = "/papers/"
+  params = { field = "언어모델" }
   weight = 2
 
 [[menu.main]]
-  name = "연구노트"
-  url = "/tags/연구노트/"
+  parent = "paper-reviews"
+  name = "멀티모달"
+  url = "/papers/"
+  params = { field = "멀티모달" }
   weight = 3
 
 [[menu.main]]
-  name = "논문리뷰"
-  url = "/tags/논문리뷰/"
+  parent = "paper-reviews"
+  name = "시계열"
+  url = "/papers/"
+  params = { field = "시계열" }
   weight = 4
+
+[[menu.main]]
+  parent = "paper-reviews"
+  name = "에이전트"
+  url = "/papers/"
+  params = { field = "에이전트" }
+  weight = 5
+
+[[menu.main]]
+  parent = "paper-reviews"
+  name = "범용·이론"
+  url = "/papers/"
+  params = { field = "범용·이론" }
+  weight = 6
 
 [[menu.main]]
   name = "회사 공유 논문"
   url = "/company-papers/"
-  weight = 5
+  weight = 50
 
 [[menu.main]]
   name = "코드분석"
   url = "/tags/코드분석/"
-  weight = 6
+  weight = 60
 
 [[menu.main]]
   name = "태그"
   url = "/tags/"
-  weight = 7
+  weight = 70
 
 [[menu.main]]
   name = "검색"
   url = "/search/"
-  weight = 8
+  weight = 80
 
 # 검색 기능
 [outputs]
   home = ["HTML", "RSS", "JSON"]
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+  topic = "topics"
+  field = "fields"

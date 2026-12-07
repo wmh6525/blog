@@ -7,6 +7,10 @@ summary: "강화학습을 한 번도 접해본 적 없는 사람도 이해할 �
 math: true
 toc: true
 draft: false
+topics: ["학습법"]
+fields: ["언어모델", "범용·이론"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

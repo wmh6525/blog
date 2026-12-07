@@ -7,6 +7,10 @@ summary: "2026년 10~11월 arXiv에 올라온 사전학습 효율·데이터 전
 math: true
 toc: true
 draft: false
+topics: ["학습법", "경량화·배포"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

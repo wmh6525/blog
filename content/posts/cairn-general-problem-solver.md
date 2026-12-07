@@ -7,6 +7,10 @@ summary: "Cairn은 '기점·목표·미지의 경로'가 있는 문제라면 무
 math: true
 toc: true
 draft: false
+topics: ["에이전트·시스템"]
+fields: ["언어모델", "에이전트"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

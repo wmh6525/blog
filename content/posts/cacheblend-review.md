@@ -7,6 +7,10 @@ summary: "CacheBlend 논문 상세 리뷰. 접두사가 아닌 위치의 KV 캐�
 math: true
 toc: true
 draft: false
+topics: ["추론·효율화", "검색·RAG"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

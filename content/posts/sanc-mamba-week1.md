@@ -6,6 +6,7 @@ categories: ["ML/AI"]
 summary: "토크나이저 없이 바이트에서 출발해 의미 단위를 스스로 발견하는 언어 모델을 설계하기까지 — Forward-Forward부터 Mamba, SANC(E3), BLT를 거쳐 SancMamba 프로토타입 구현과 의미 단위 청킹 문제 발견까지의 여정."
 math: true
 toc: true
+post_group: research
 ---
 
 <!-- LEARNING-START -->

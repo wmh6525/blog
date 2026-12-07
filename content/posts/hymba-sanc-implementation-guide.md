@@ -7,6 +7,7 @@ summary: "Hymba 하이브리드 아키텍처와 SANC(E3) 공리 체계를 결합
 math: true
 toc: true
 draft: false
+post_group: research
 ---
 
 <!-- LEARNING-START -->

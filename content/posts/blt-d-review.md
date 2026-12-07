@@ -7,6 +7,10 @@ summary: "Fast Byte Latent Transformer 논문 상세 리뷰. BLT-D(BLT Diffusion
 math: true
 toc: true
 draft: false
+topics: ["모델 아키텍처", "추론·효율화"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

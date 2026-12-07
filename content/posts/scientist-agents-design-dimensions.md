@@ -7,6 +7,10 @@ summary: "모든 Scientist Agent는 '가설→실험→분석→논문' 파이�
 math: true
 toc: true
 draft: false
+topics: ["에이전트·시스템"]
+fields: ["언어모델", "에이전트"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

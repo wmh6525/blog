@@ -7,6 +7,10 @@ summary: "CAGRA 논문 상세 리뷰. GPU 병렬성을 극대화한 고정 차�
 math: true
 toc: true
 draft: false
+topics: ["추론·효율화", "검색·RAG"]
+fields: ["정보검색"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

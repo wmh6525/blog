@@ -7,6 +7,10 @@ summary: "LLaDA 8B 논문 심화 리뷰. from scratch 학습으로 LLaMA3와 경
 math: true
 toc: true
 draft: false
+topics: ["모델 아키텍처", "학습법"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

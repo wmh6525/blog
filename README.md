@@ -81,6 +81,21 @@ git push -u origin main
 
 ## 새 글 작성법
 
+### 논문 분류
+
+논문 리뷰·서베이·관련 개념 해설과 코드 분석은 front matter에 다음 항목을 추가하면 `/papers/` 논문 모음에 자동으로 표시된다. 기존 태그·카테고리와 URL은 유지한다.
+
+```yaml
+post_group: papers
+paper_library: true
+topics: ["경량화·배포", "모델 아키텍처"]
+fields: ["비전"]
+```
+
+`topics`는 연구 주제이며 학습법, 모델 아키텍처, 추론·효율화, 검색·RAG, 메모리·지속학습, 평가·해석, 경량화·배포, 에이전트·시스템을 사용한다. `fields`는 적용 분야이며 비전, 언어모델, 멀티모달, 시계열, 정보검색, 에이전트, 범용·이론을 사용한다. 여러 분류가 맞으면 배열에 함께 적는다. 새 분류 값은 모음의 선택지와 분류별 목록에 자동으로 반영된다.
+
+모든 게시글은 `post_group`으로 상위 메뉴를 나눈다: 논문 리뷰·서베이·관련 코드 분석은 `papers`, 개인 학습·설계 기록은 `research`, 프로젝트·대회 구현 과정은 `devlog`, 회사 공유 논문은 `company`다. `research`와 `devlog`는 각각 `/research-notes/`, `/devlogs/`에 자동 표시된다. 논문 글은 `post_group: papers`와 `paper_library: true`를 함께 적는다. 회사 공유 논문은 기존 `content/company-papers/`에 작성한다. 논문리뷰 메뉴의 하위 항목은 `/papers/?field=비전`처럼 분야 필터에 연결한다.
+
 ### 방법 1: 직접 마크다운 작성
 
 ```bash

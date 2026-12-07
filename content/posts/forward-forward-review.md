@@ -7,6 +7,10 @@ summary: "Geoffrey Hinton이 제안한 Forward-Forward Algorithm 리뷰. Backwar
 math: true
 toc: true
 draft: false
+topics: ["학습법"]
+fields: ["범용·이론"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

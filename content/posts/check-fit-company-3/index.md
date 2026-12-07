@@ -7,6 +7,7 @@ summary: "회사 검색, 결과 공유 링크, 회원 기록, 랭킹을 붙이�
 math: false
 toc: true
 draft: false
+post_group: devlog
 ---
 
 <!-- LEARNING-START -->

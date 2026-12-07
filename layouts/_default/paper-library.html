@@ -1,0 +1,94 @@
+{{ define "main" }}
+<article class="post-single paper-library">
+  <header class="post-header">
+    <h1 class="post-title">{{ .Title }}</h1>
+  </header>
+  <div class="post-content">{{ .Content }}</div>
+  {{ $papers := where site.RegularPages "Params.paper_library" true }}
+  {{ $topics := slice }}{{ $fields := slice }}
+  {{ range $papers }}
+    {{ range .Params.topics }}{{ $topics = $topics | append . }}{{ end }}
+    {{ range .Params.fields }}{{ $fields = $fields | append . }}{{ end }}
+  {{ end }}
+  <form id="paper-filters" class="paper-filters" role="search" aria-label="논문 필터">
+    <div>
+      <label for="paper-topic">연구 주제</label>
+      <select id="paper-topic" name="topic">
+        <option value="">모든 주제</option>
+        {{ range sort (uniq $topics) }}<option value="{{ . }}">{{ . }}</option>{{ end }}
+      </select>
+    </div>
+    <div>
+      <label for="paper-field">적용 분야</label>
+      <select id="paper-field" name="field">
+        <option value="">모든 분야</option>
+        {{ range sort (uniq $fields) }}<option value="{{ . }}">{{ . }}</option>{{ end }}
+      </select>
+    </div>
+    <div class="paper-query">
+      <label for="paper-query">제목·요약 검색</label>
+      <input id="paper-query" name="q" type="search" placeholder="예: TinyGLASS, 지속학습" autocomplete="off">
+    </div>
+    <button type="reset">초기화</button>
+  </form>
+  <noscript><p>아래에 전체 글이 표시됩니다. 연구 주제·적용 분야 링크로도 모아볼 수 있습니다.</p></noscript>
+  <p id="paper-count" class="paper-count" aria-live="polite">전체 {{ len $papers }}편</p>
+  <p id="paper-empty" hidden>조건에 맞는 글이 없습니다. 다른 분류를 고르거나 검색어를 지워보세요.</p>
+  <div id="paper-list">
+  {{ range $papers.ByDate.Reverse }}
+    <article class="paper-card" data-topics="{{ delimit .Params.topics "|" }}" data-fields="{{ delimit .Params.fields "|" }}">
+      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      <p class="paper-summary">{{ .Params.summary | plainify }}</p>
+      <div class="paper-labels">
+        <span class="paper-label-caption">주제</span>
+        {{ range .GetTerms "topics" }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
+        <span class="paper-label-caption">분야</span>
+        {{ range .GetTerms "fields" }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
+      </div>
+      <p class="paper-date"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time></p>
+    </article>
+  {{ end }}
+  </div>
+</article>
+<script>
+(() => {
+  const form = document.getElementById('paper-filters');
+  const topic = document.getElementById('paper-topic');
+  const field = document.getElementById('paper-field');
+  const query = document.getElementById('paper-query');
+  const cards = [...document.querySelectorAll('.paper-card')];
+  const params = new URLSearchParams(location.search);
+  for (const [control, key] of [[topic, 'topic'], [field, 'field']]) {
+    const value = params.get(key) || '';
+    if ([...control.options].some(option => option.value === value)) control.value = value;
+  }
+  query.value = params.get('q') || '';
+  function filter(updateUrl = true) {
+    const words = query.value.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
+    let count = 0;
+    for (const card of cards) {
+      const text = card.textContent.toLocaleLowerCase();
+      const match = (!topic.value || card.dataset.topics.split('|').includes(topic.value))
+        && (!field.value || card.dataset.fields.split('|').includes(field.value))
+        && words.every(word => text.includes(word));
+      card.hidden = !match;
+      if (match) count++;
+    }
+    document.getElementById('paper-count').textContent = '전체 ' + cards.length + '편 중 ' + count + '편';
+    document.getElementById('paper-empty').hidden = count !== 0;
+    if (updateUrl) {
+      const url = new URL(location.href);
+      for (const [key, value] of [['topic', topic.value], ['field', field.value], ['q', query.value]]) {
+        if (value) url.searchParams.set(key, value); else url.searchParams.delete(key);
+      }
+      history.replaceState(null, '', url);
+    }
+  }
+  form.addEventListener('input', () => filter());
+  form.addEventListener('change', () => filter());
+  form.addEventListener('submit', event => { event.preventDefault(); filter(); });
+  form.addEventListener('reset', () => { requestAnimationFrame(() => { topic.value = ''; field.value = ''; query.value = ''; filter(); }); });
+  filter(false);
+})();
+</script>
+{{ end }}

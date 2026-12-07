@@ -7,6 +7,10 @@ summary: "RAG의 검색·추론 지연을 극적으로 줄이는 최신 기법 2
 math: true
 toc: true
 draft: false
+topics: ["추론·효율화", "검색·RAG"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

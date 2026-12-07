@@ -7,6 +7,10 @@ summary: "Mamba-1/2/3의 공식 구현체(state-spaces/mamba)를 소스코드 �
 math: true
 toc: true
 draft: false
+topics: ["모델 아키텍처"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

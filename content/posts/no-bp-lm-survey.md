@@ -7,6 +7,10 @@ summary: "역전파 없이 언어 모델을 처음부터 학습하려는 연구 
 math: true
 toc: true
 draft: false
+topics: ["학습법"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

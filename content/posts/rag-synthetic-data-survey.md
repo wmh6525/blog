@@ -7,6 +7,10 @@ summary: "도메인에 질의 라벨이 없을 때, 문서만으로 RAG 학습 �
 math: true
 toc: true
 draft: false
+topics: ["학습법", "검색·RAG"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

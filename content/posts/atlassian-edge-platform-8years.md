@@ -7,6 +7,7 @@ summary: "Atlassian 정리해고로 8년 근무를 마감한 Vasilios Syrakis가
 math: false
 toc: true
 draft: false
+post_group: research
 ---
 
 <!-- LEARNING-START -->

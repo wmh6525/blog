@@ -7,6 +7,10 @@ summary: "의미 표상을 attention과 별도로 저장해 해마 기능을 모
 math: true
 toc: true
 draft: false
+topics: ["모델 아키텍처", "메모리·지속학습"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

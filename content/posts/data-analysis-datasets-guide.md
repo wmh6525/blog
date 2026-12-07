@@ -7,6 +7,7 @@ summary: "데이터 분석 시험 대비를 위한 회귀/분류 연습 데이�
 math: true
 toc: true
 draft: false
+post_group: research
 ---
 
 <!-- LEARNING-START -->

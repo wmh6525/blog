@@ -12,6 +12,7 @@ cover:
   alt: "홈런 더비 도트 야구 게임 소개 이미지"
   caption: "링크 공유용으로 만든 소개 이미지. 실제 플레이 화면은 아니다."
   relative: true
+post_group: devlog
 ---
 
 ## 처음 읽는 분을 위한 안내

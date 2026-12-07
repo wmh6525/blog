@@ -7,6 +7,10 @@ summary: "HiPPO 논문 리뷰. 연속 시간 입력을 직교 다항식 기저�
 math: true
 toc: true
 draft: false
+topics: ["모델 아키텍처"]
+fields: ["범용·이론", "시계열"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

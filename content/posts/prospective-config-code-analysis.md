@@ -7,6 +7,10 @@ summary: "YuhangSong/Prospective-Configuration 레포를 소스코드 수준에�
 math: true
 toc: true
 draft: false
+topics: ["학습법"]
+fields: ["범용·이론"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

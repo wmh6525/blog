@@ -7,6 +7,7 @@ summary: "데이터 분석 시험의 회귀(Regression) 문제 대비. 결측치
 math: true
 toc: true
 draft: false
+post_group: research
 ---
 
 <!-- LEARNING-START -->

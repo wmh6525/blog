@@ -7,6 +7,10 @@ summary: "9월 중순~말 arXiv에서 메모리 레이어, 저망각 파인튜�
 math: true
 toc: true
 draft: false
+topics: ["학습법", "메모리·지속학습"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

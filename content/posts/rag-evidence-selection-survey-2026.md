@@ -7,6 +7,10 @@ summary: "2026년 10~11월 arXiv RAG 논문 정리. 긴 문맥 모델이 '다 �
 math: true
 toc: true
 draft: false
+topics: ["검색·RAG"]
+fields: ["언어모델", "에이전트"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

@@ -7,6 +7,10 @@ summary: "State Space Model을 수식 중심으로 설명한다. 연속 시간 O
 math: true
 toc: true
 draft: false
+topics: ["모델 아키텍처"]
+fields: ["범용·이론", "시계열"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

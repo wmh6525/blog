@@ -7,6 +7,7 @@ summary: "생년월일과 회사 설립일로 사주 궁합을, 내 사진과 �
 math: false
 toc: true
 draft: false
+post_group: devlog
 ---
 
 <!-- LEARNING-START -->

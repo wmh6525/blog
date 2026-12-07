@@ -7,6 +7,10 @@ summary: "Mamba 논문 리뷰. 입력 의존적 상태 전이(Selective SSM)로 
 math: true
 toc: true
 draft: false
+topics: ["모델 아키텍처"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

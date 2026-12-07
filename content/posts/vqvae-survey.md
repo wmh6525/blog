@@ -7,6 +7,10 @@ summary: "오토인코더(AE)부터 VQ-VAE, 그리고 최신 FSQ까지의 계보
 math: true
 toc: true
 draft: false
+topics: ["모델 아키텍처", "학습법"]
+fields: ["비전", "멀티모달"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

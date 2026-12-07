@@ -7,6 +7,10 @@ summary: "MBLM(Multiscale Byte Language Model, IBM Research, ICML 2025 Workshop)
 math: true
 toc: true
 draft: false
+topics: ["모델 아키텍처", "추론·효율화"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

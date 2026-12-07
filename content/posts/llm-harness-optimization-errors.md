@@ -7,6 +7,10 @@ summary: "LLM harness는 겉으로 단순한 wrapper 같지만, prompt 한 글�
 math: true
 toc: true
 draft: false
+topics: ["평가·해석", "에이전트·시스템"]
+fields: ["언어모델", "에이전트"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

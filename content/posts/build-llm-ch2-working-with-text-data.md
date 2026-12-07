@@ -7,6 +7,7 @@ summary: "Sebastian Raschka의 'Build a Large Language Model (From Scratch)' 챕
 math: true
 toc: true
 draft: false
+post_group: research
 ---
 
 <!-- LEARNING-START -->

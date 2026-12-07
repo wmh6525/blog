@@ -6,6 +6,7 @@ categories: ["ML/AI"]
 summary: "정답 텍스트를 본 hidden state로 예측하던 문제를 수정하고 수치 예측과 설명 생성을 나눈 과정."
 toc: true
 draft: false
+post_group: devlog
 ---
 
 [시리즈 안내]({{< relref "posts/financial-llm-devlog" >}}) · 이전: [LoRA 학습]({{< relref "posts/financial-llm-lora-training" >}}) · 다음: [서비스 연동]({{< relref "posts/financial-llm-serving" >}})
@@ -99,3 +100,4 @@ labels[attention_mask == 0] = -100
 누수 검증에는 학습·추론 입력 비교와 피처 생성 경로 점검이 필요하다. 초기 정확도가 낮다는 사실이나 최종 정확도가 100% 미만이라는 사실만으로 누수가 없다고 판정할 수 없다.
 
 출처: 노션 「260107 일지」, 「260108 일지」, 「260112 일지」, 「260113 일지」, 「260115 일지」 및 V3 코드.
+

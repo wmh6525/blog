@@ -7,6 +7,10 @@ summary: "Byte Latent Transformer(BLT)와 바이트/문자 수준 언어 모델 
 math: true
 toc: true
 draft: false
+topics: ["모델 아키텍처"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

@@ -7,6 +7,7 @@ summary: "계산을 전부 브라우저에서 하는 앱이라면 M1 맥북 에�
 math: false
 toc: true
 draft: false
+post_group: devlog
 ---
 
 <!-- LEARNING-START -->

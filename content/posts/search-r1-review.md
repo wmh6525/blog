@@ -7,6 +7,10 @@ summary: "Search-R1 논문 상세 리뷰. DeepSeek-R1의 RL 접근법을 검색 
 math: true
 toc: true
 draft: false
+topics: ["학습법", "검색·RAG"]
+fields: ["언어모델", "에이전트"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

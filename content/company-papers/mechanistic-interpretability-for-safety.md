@@ -7,6 +7,7 @@ summary: "Barez 외, Understanding AI from the Inside (arXiv:2611.08438v2). 해�
 math: false
 toc: true
 draft: false
+post_group: company
 ---
 
 **원문** — Fazl Barez, Tung-Yu Wu, Hunar Batra, Gabriele Dominici 외,

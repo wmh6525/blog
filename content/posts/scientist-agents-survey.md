@@ -7,6 +7,10 @@ summary: "Scientist Agents 종합 심층 분석. The AI Scientist (Sakana), AI S
 math: true
 toc: true
 draft: false
+topics: ["에이전트·시스템"]
+fields: ["언어모델", "에이전트"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

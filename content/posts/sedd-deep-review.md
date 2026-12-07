@@ -7,6 +7,10 @@ summary: "SEDD(Score Entropy Discrete Diffusion) 심화 리뷰. ICML 2024 Best P
 math: true
 toc: true
 draft: false
+topics: ["학습법"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

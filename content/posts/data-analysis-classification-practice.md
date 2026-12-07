@@ -7,6 +7,7 @@ summary: "실제 Titanic 데이터에 인공적으로 결측치를 추가하고 
 math: true
 toc: true
 draft: false
+post_group: research
 ---
 
 <!-- LEARNING-START -->

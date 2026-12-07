@@ -7,6 +7,10 @@ summary: "LLM에 의료·법률·금융·사내 문서 같은 도메인을 학�
 math: true
 toc: true
 draft: false
+topics: ["학습법", "메모리·지속학습"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

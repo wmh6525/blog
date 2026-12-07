@@ -7,6 +7,10 @@ summary: "CRAG(Corrective Retrieval Augmented Generation) 논문 상세 리뷰. 
 math: true
 toc: true
 draft: false
+topics: ["검색·RAG"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

@@ -7,6 +7,10 @@ summary: "Mamba/SSM 계열의 모든 주요 모델을 정리한다. 이론적 �
 math: true
 toc: true
 draft: false
+topics: ["모델 아키텍처"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

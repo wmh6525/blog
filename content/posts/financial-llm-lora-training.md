@@ -6,6 +6,7 @@ categories: ["ML/AI"]
 summary: "재무 항목별 변화율·비율 설계, LoRA 설정, 손실 가중치와 DDP 학습 과정의 시행착오."
 toc: true
 draft: false
+post_group: devlog
 ---
 
 [시리즈 안내와 공개 범위]({{< relref "posts/financial-llm-devlog" >}}) · 다음: [정보누수 수정]({{< relref "posts/financial-llm-leakage" >}})
@@ -116,3 +117,4 @@ CUDA_VISIBLE_DEVICES=0,1 torchrun \
 공개 파일은 당시 코드 보관본이며, 실행 환경을 고정한 배포 패키지는 아니다. 특히 DDP에서 rank 0의 early stopping 결정을 다른 rank와 공유하는지, 검증 지표를 rank 전체에서 집계하는지, 마지막 누적 배치의 optimizer step이 실행되는지를 점검해야 한다. 이 글을 작성하며 GPU 학습을 다시 실행하지 않았다.
 
 출처: 노션 「260108 일지」, 「260109 일지」, 「260115 일지」, V3 전체 코드 기록.
+

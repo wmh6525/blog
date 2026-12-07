@@ -7,6 +7,10 @@ summary: "Mercury(Inception Labs) 심화 리뷰. 세계 최초 상용 규모 dif
 math: true
 toc: true
 draft: false
+topics: ["추론·효율화"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

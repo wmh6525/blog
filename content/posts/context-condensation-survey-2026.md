@@ -7,6 +7,10 @@ summary: "2026년 기준 LLM 컨텍스트 압축(context condensation / compacti
 math: true
 toc: true
 draft: false
+topics: ["추론·효율화", "메모리·지속학습"]
+fields: ["언어모델", "에이전트"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

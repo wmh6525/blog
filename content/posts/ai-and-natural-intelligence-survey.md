@@ -7,6 +7,10 @@ summary: "AI와 생물학적 지능의 관계를 다룬 연구를 8개 축으로
 math: true
 toc: true
 draft: false
+topics: ["평가·해석"]
+fields: ["언어모델", "멀티모달", "범용·이론"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

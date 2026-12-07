@@ -7,6 +7,10 @@ summary: "TurboRAG 논문 상세 리뷰. 청크별 KV 캐시를 오프라인 사
 math: true
 toc: true
 draft: false
+topics: ["추론·효율화", "검색·RAG"]
+fields: ["언어모델"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

@@ -7,6 +7,10 @@ summary: "지난 1년(2025.06~2026.06) AI Scientist 방법론 논문 40+편 종�
 math: true
 toc: true
 draft: false
+topics: ["에이전트·시스템"]
+fields: ["언어모델", "에이전트"]
+paper_library: true
+post_group: papers
 ---
 
 <!-- LEARNING-START -->

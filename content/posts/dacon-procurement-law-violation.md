@@ -7,6 +7,7 @@ summary: "고정 모델(Gemma 4-26B-A4B)·파인튜닝 금지·2시간 추론 �
 math: true
 toc: true
 draft: false
+post_group: devlog
 ---
 
 <!-- LEARNING-START -->
