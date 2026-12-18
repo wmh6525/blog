@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+<title id="title">로봇팔의 계획, 행동, 접촉 피드백</title><desc id="desc">카메라, 로봇 상태와 언어 지시를 받아 계획과 행동 후보를 생성하고 힘과 촉각으로 검증한 후 제어기로 실행한다. 관측이 다시 들어오는 폐루프이며 미래 장면 학습은 선택적으로 표시한다.</desc>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#557084" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="780" rx="24" fill="#f3f7fb"/>
+<g font-family="Apple SD Gothic Neo,Malgun Gothic,sans-serif">
+<text x="50" y="62" font-size="18" fill="#147b73" letter-spacing="2">CLOSED-LOOP MANIPULATION</text>
+<text x="50" y="112" font-size="36" font-weight="700" fill="#10283e">정책의 예측과 실제 접촉을 연결하기</text>
+<text x="50" y="151" font-size="21" fill="#496174">여러 연구 방향을 함께 설명한 개념도 · 모든 모델이 같은 구성을 쓰지는 않음</text>
+<g stroke="#557084" stroke-width="3" fill="none" marker-end="url(#a)"><path d="M270 340H320"/><path d="M560 340H610"/><path d="M850 340H900"/><path d="M1020 425V591H180V425"/><path d="M730 465V425"/></g>
+<g stroke-width="2"><rect x="50" y="250" width="220" height="175" rx="18" fill="#fff" stroke="#c2d1de"/><rect x="320" y="250" width="240" height="175" rx="18" fill="#dff4ee" stroke="#68b9a7"/><rect x="610" y="250" width="240" height="175" rx="18" fill="#e8edf9" stroke="#8da3d2"/><rect x="900" y="250" width="250" height="175" rx="18" fill="#fff" stroke="#c2d1de"/><rect x="610" y="465" width="240" height="86" rx="14" fill="#fff0dd" stroke="#d6a65c"/></g>
+<g fill="#10283e" font-size="26" font-weight="700"><text x="75" y="292">관측과 지시</text><text x="345" y="292">계획·정책</text><text x="635" y="292">후보 검증</text><text x="925" y="292">실행</text></g>
+<g fill="#405a70" font-size="21"><text x="75" y="337">카메라 / 3D</text><text x="75" y="369">관절 상태 / 언어</text><text x="345" y="337">하위 작업 선택</text><text x="345" y="369">행동 청크 생성</text><text x="635" y="337">힘·촉각 메모리</text><text x="635" y="369">진행·실패 판단</text><text x="925" y="337">제어기 → 로봇팔</text><text x="925" y="369">위치 또는 힘 목표</text><text x="635" y="500">선택적 추가 센서</text><text x="635" y="530">힘·토크 / 촉각</text></g>
+<text x="290" y="580" fill="#147b73" font-size="22" font-weight="700">다시 관측 → 상태 갱신 → 필요하면 재계획</text>
+<rect x="50" y="650" width="1100" height="85" rx="16" fill="#10283e"/>
+<text x="75" y="685" fill="#fff" font-size="23" font-weight="700">학습 시: 미래 장면 예측을 보조 목표로 사용할 수 있음</text>
+<text x="75" y="717" fill="#bbd2e3" font-size="20">세계 모델이 있다는 것 ≠ 매 동작마다 영상 전체를 생성하거나 명시적 탐색을 수행한다는 것</text>
+<text x="50" y="218" fill="#496174" font-size="19">느린 과제 계획과 빠른 하위 제어는 서로 다른 주기로 실행할 수 있다.</text>
+</g></svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">로봇팔 연구의 여섯 가지 변화</title><desc id="desc">로봇팔 주변에 범용 정책, 미래 예측, 3D 정렬, 힘과 촉각, 데이터 전이, 실시간 실행이라는 여섯 연구 축을 배치한 개념도.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1729"/><stop offset="1" stop-color="#17354a"/></linearGradient></defs>
+<rect width="1200" height="760" rx="24" fill="url(#bg)"/>
+<g font-family="Apple SD Gothic Neo,Malgun Gothic,sans-serif">
+<text x="55" y="65" fill="#66dfcd" font-size="18" letter-spacing="3">ROBOT MANIPULATION · 2026.12</text>
+<text x="55" y="118" fill="#fff" font-size="38" font-weight="700">로봇팔, 동작에서 작업으로</text>
+<text x="55" y="155" fill="#b9cbdd" font-size="21">무엇을 할지 이해하고, 접촉을 확인하며, 실패 후 다시 시도하기</text>
+<g stroke="#426278" stroke-width="2" fill="none" stroke-dasharray="5 7"><path d="M350 270H455L520 380"/><path d="M350 440H450"/><path d="M350 610H450L530 500"/><path d="M850 270H750L680 380"/><path d="M850 440H750"/><path d="M850 610H740L670 500"/></g>
+<g fill="#162e43" stroke="#35536c" stroke-width="1.5">
+<rect x="50" y="210" width="300" height="120" rx="16"/><rect x="50" y="380" width="300" height="120" rx="16"/><rect x="50" y="550" width="300" height="120" rx="16"/>
+<rect x="850" y="210" width="300" height="120" rx="16"/><rect x="850" y="380" width="300" height="120" rx="16"/><rect x="850" y="550" width="300" height="120" rx="16"/></g>
+<g font-size="25" fill="#fff" font-weight="700"><text x="75" y="252">01 범용 정책</text><text x="75" y="422">02 미래 예측</text><text x="75" y="592">03 3D 정렬</text><text x="875" y="252">04 힘과 촉각</text><text x="875" y="422">05 데이터 전이</text><text x="875" y="592">06 실시간 실행</text></g>
+<g font-size="20" fill="#b9cbdd"><text x="75" y="292">언어 지시 → 행동</text><text x="75" y="462">다음 장면 + 다음 동작</text><text x="75" y="632">관측과 행동의 좌표 통일</text><text x="875" y="292">어디로 + 얼마나 세게</text><text x="875" y="462">사람의 영상 → 로봇</text><text x="875" y="632">추론 지연과 복구 관리</text></g>
+<ellipse cx="600" cy="617" rx="160" ry="23" fill="#07111d" opacity=".6"/>
+<rect x="493" y="562" width="196" height="45" rx="12" fill="#47657e"/><rect x="550" y="515" width="80" height="57" rx="12" fill="#91a9bd"/>
+<g fill="none" stroke-linecap="round"><path d="M590 525L500 426" stroke="#6bdcca" stroke-width="48"/><path d="M500 426L622 322" stroke="#9db7ce" stroke-width="43"/><path d="M622 322L711 394" stroke="#6bdcca" stroke-width="32"/></g>
+<g fill="#17354a" stroke="#d8ebf5" stroke-width="8"><circle cx="590" cy="525" r="26"/><circle cx="500" cy="426" r="28"/><circle cx="622" cy="322" r="24"/></g>
+<g stroke="#d8ebf5" fill="none" stroke-linecap="round" stroke-width="13"><path d="M711 394L735 419L720 447"/><path d="M711 394L692 424L704 449"/></g>
+<rect x="700" y="458" width="27" height="30" rx="4" fill="#ffbc75"/><path d="M711 500v29" stroke="#ffbc75" stroke-width="3" stroke-dasharray="4 4"/>
+<text x="55" y="720" fill="#91a9bd" font-size="17">직접 제작한 개념도 · 특정 로봇의 설계도나 모델 성능 순위를 뜻하지 않음</text>
+</g></svg>
